@@ -1,4 +1,6 @@
-# LiteCut Pro — Lightweight Offline Video Editor for Windows 10
+# 🎬 LiteCut Pro — Lightweight Offline Video Editor for Windows 10
+
+![Free Video Editor](https://img.shields.io/badge/Free-Video%20Editor-blue) [![Agensi.io](https://img.shields.io/badge/Agensi.io-Free%20AI%20Skills-purple)](https://www.agensi.io)
 
 > **LiteCut Pro 1.0 — a lightweight, offline video editor for Windows 10 that runs on low-end PCs, including 512 MB RAM and single-core processors. Trim, split, add titles, apply filters, and export to WebM / MP4. No internet, no account, files never leave your PC.**
 
@@ -26,7 +28,7 @@ LiteCut Pro is a Premiere Pro–style video editor built to work where heavy edi
 
 ## Download & Install (Windows 10, offline)
 
-> Note: this repo currently contains only a README and a license. Add `LiteCutPro.exe` to a GitHub Release, or add the editor files here, so visitors can actually download it — that is the single biggest SEO and conversion fix for this repo.
+> Note: the LiteCut Pro source is in this repo. Download `LiteCutPro.exe` from a GitHub Release when available, or add the editor files here, so visitors can actually download it — that is the single biggest SEO and conversion fix for this repo.
 
 1. Copy `LiteCutPro.exe` to the Windows 10 PC (a USB stick is fine).
 2. Double-click it.
@@ -79,3 +81,10 @@ See [LICENSE](LICENSE).
 ---
 
 **Keywords:** lightweight video editor, offline video editor, Windows 10 video editor, low-end PC video editor, 512 MB RAM video editor, Premiere Pro alternative, free video editor for old PC, WebM MP4 video editor
+
+
+## 🔗 More by MegaArtAiKing
+
+Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.
