@@ -88,3 +88,16 @@ See [LICENSE](LICENSE).
 Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
 
 ⭐ Star this repo if it helps you.
+
+
+## Export settings checklist
+
+Before exporting, work through this quick check:
+
+- [ ] Play the timeline once from start to finish and listen for clipped audio or silent gaps.
+- [ ] Confirm the first and last frames are the ones you intend (no stray black frames after trimming).
+- [ ] Choose the format for the destination: MP4 for the widest player/phone compatibility, WebM for smaller web embeds.
+- [ ] Match resolution to the source: exporting 480p footage at 1080p only makes a bigger file, not a sharper video.
+- [ ] On a very low-memory PC, export at 480p first to verify the edit, then re-export higher if the machine handles it.
+- [ ] Close other heavy programs during export and keep the output folder on a drive with free space.
+- [ ] After export, open the finished file in a regular player and check the beginning, middle, and end before sharing it.
