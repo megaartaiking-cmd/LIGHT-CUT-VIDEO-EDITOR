@@ -101,3 +101,14 @@ Before exporting, work through this quick check:
 - [ ] On a very low-memory PC, export at 480p first to verify the edit, then re-export higher if the machine handles it.
 - [ ] Close other heavy programs during export and keep the output folder on a drive with free space.
 - [ ] After export, open the finished file in a regular player and check the beginning, middle, and end before sharing it.
+
+
+## Your First Edit in Five Minutes
+
+New to LiteCut Pro? This tiny project touches every track once:
+
+1. **Start with the demo project** (one click) so you can learn the timeline without hunting for footage. On a 512 MB PC, turn on 512 MB mode first for the quarter-resolution preview.
+2. **Trim and split:** drag a clip on V1 to move it, put the playhead where the good part starts, split there, and delete the part you don't want. Undo/redo is your safety net — experiment freely.
+3. **Add a title on V2** over the opening seconds, and try one of the 7 transitions between two clips.
+4. **Fix the sound on A1:** lower the volume under your title and add a short fade at the end so the video doesn't stop abruptly.
+5. **Save the project file**, then export at 480p MP4 as a test. If that plays smoothly, re-export at a higher resolution for the final copy.
